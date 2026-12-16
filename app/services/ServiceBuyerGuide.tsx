@@ -13,6 +13,275 @@ type BuyerGuide = {
 };
 
 const guides: Record<string, BuyerGuide> = {
+  "workflow-automation": {
+    "process": [
+      {
+        "title": "Workflow and process assessment",
+        "description": "Identify existing business processes, repetitive tasks, application dependencies, decision rules, approval requirements and operational bottlenecks."
+      },
+      {
+        "title": "Automation architecture and implementation",
+        "description": "Develop structured workflows, application integrations, conditional logic, AI capabilities and human review mechanisms based on project requirements."
+      },
+      {
+        "title": "Validation and operational rollout",
+        "description": "Evaluate workflow accuracy, execution reliability, access controls, exception handling, monitoring and recovery requirements before production rollout."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How much do AI workflow automation services cost?",
+        "answer": "Costs depend on workflow complexity, document volumes, application integrations, model usage, security requirements and infrastructure. An estimate can be prepared after assessing your processes."
+      },
+      {
+        "question": "Does every automated workflow require artificial intelligence?",
+        "answer": "No. Predictable tasks can often be automated using rules and application integrations. AI is useful for tasks involving unstructured information, language understanding or contextual analysis."
+      },
+      {
+        "question": "Can workflow automation integrate with existing business software?",
+        "answer": "Yes. Workflows can connect existing applications through supported APIs, webhooks, databases and authorized data exchange mechanisms."
+      },
+      {
+        "question": "Can automated workflows include human approvals?",
+        "answer": "Yes. Workflows can include review checkpoints, approval rules, escalation paths and permission-based controls for sensitive or uncertain decisions."
+      },
+      {
+        "question": "How are automated workflow failures handled?",
+        "answer": "Workflows can incorporate validation, execution logs, retry policies, duplicate prevention, exception handling and manual review mechanisms based on operational requirements."
+      }
+    ]
+  },
+
+  "backend-development": {
+    "process": [
+      {
+        "title": "Technical requirements and architecture assessment",
+        "description": "Review business requirements, existing applications, data models, API consumers, security needs and expected workloads to define the backend architecture."
+      },
+      {
+        "title": "Backend development and system integration",
+        "description": "Develop application services, database models, APIs, authentication, background processing and required integrations using maintainable engineering practices."
+      },
+      {
+        "title": "Testing and production readiness",
+        "description": "Validate API functionality, business logic, permissions, database operations, error handling and deployment requirements before production rollout."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How much do backend development services cost?",
+        "answer": "Costs depend on application complexity, API requirements, database architecture, integrations, security needs and development scope. A project estimate can be prepared after assessing your technical requirements."
+      },
+      {
+        "question": "Do you provide Python backend development services?",
+        "answer": "Yes. Our backend engineering capabilities include Python, Django, Django REST Framework and FastAPI for business applications, APIs, SaaS platforms and AI-powered systems."
+      },
+      {
+        "question": "Can you develop APIs for an existing frontend application?",
+        "answer": "Yes. We can develop backend APIs for existing React, Angular and other frontend applications based on their data requirements, authentication mechanisms and integration needs."
+      },
+      {
+        "question": "Can you improve an existing backend's performance?",
+        "answer": "We can review API response times, database queries, indexing, caching, background tasks and application architecture to identify and validate performance improvements."
+      },
+      {
+        "question": "Do all backend applications require microservices?",
+        "answer": "No. A modular monolithic architecture may be more appropriate for many applications. Microservices should be considered when independent deployment, workload separation or organizational requirements justify the additional complexity."
+      }
+    ]
+  },
+
+  "custom-erp-development": {
+    "process": [
+      {
+        "title": "Business process and requirements assessment",
+        "description": "Review departmental workflows, existing applications, business rules, reporting requirements and data sources to define the required ERP modules."
+      },
+      {
+        "title": "ERP architecture and module development",
+        "description": "Design centralized data structures, application interfaces, business modules, permissions and system integrations around your operational requirements."
+      },
+      {
+        "title": "Data validation and phased implementation",
+        "description": "Validate business workflows, data migration, reporting accuracy and access controls before planning user onboarding and phased production rollout."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How much does custom ERP software development cost?",
+        "answer": "Costs depend on the number of ERP modules, business workflow complexity, integrations, data migration, security requirements and deployment infrastructure. A project estimate can be prepared after reviewing your requirements."
+      },
+      {
+        "question": "What is the difference between custom ERP and off-the-shelf ERP?",
+        "answer": "Off-the-shelf ERP provides predefined modules and workflows. Custom ERP can be designed around specific business processes, integrations and reporting requirements. The appropriate approach depends on business needs, budget and long-term maintenance costs."
+      },
+      {
+        "question": "Can you integrate ERP with our existing business applications?",
+        "answer": "Yes. ERP integrations can be developed using supported APIs, databases and data exchange mechanisms, depending on the interfaces and permissions available in your existing systems."
+      },
+      {
+        "question": "Can existing business data be migrated into a new ERP system?",
+        "answer": "Data migration can be planned through source assessment, data mapping, transformation and validation. Migration requirements depend on the quality, volume and structure of existing business records."
+      },
+      {
+        "question": "Can ERP software be implemented in phases?",
+        "answer": "Yes. ERP development can be organized into prioritized modules and phased releases to support controlled testing, user onboarding and operational adoption."
+      }
+    ]
+  },
+
+  "saas-product-development": {
+    "process": [
+      {
+        "title": "Product discovery and MVP planning",
+        "description": "Define target customers, core product workflows, pricing model, essential features and technical requirements for the initial release."
+      },
+      {
+        "title": "SaaS architecture and development",
+        "description": "Develop product interfaces, backend services, tenant architecture, customer management and required subscription integrations."
+      },
+      {
+        "title": "Product validation and launch",
+        "description": "Validate tenant isolation, application functionality, billing workflows, performance and deployment readiness before planning the product launch."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How much does SaaS product development cost?",
+        "answer": "Costs depend on product complexity, required features, tenant architecture, billing integrations, security requirements and infrastructure. A project estimate can be prepared after reviewing the development scope."
+      },
+      {
+        "question": "Can you develop a SaaS MVP for a startup?",
+        "answer": "Yes. We can help identify essential features and develop an initial SaaS product suitable for gathering customer feedback and validating business requirements."
+      },
+      {
+        "question": "What is multi-tenant SaaS architecture?",
+        "answer": "Multi-tenant architecture allows a software platform to serve multiple customer organizations while maintaining appropriate separation of their data, users, permissions and configurations."
+      },
+      {
+        "question": "Can you integrate subscription billing into our SaaS product?",
+        "answer": "Yes. Subscription billing can be integrated using suitable payment providers, plan management, webhooks and application-level feature access controls."
+      },
+      {
+        "question": "Can you add AI features to an existing SaaS platform?",
+        "answer": "Yes. AI assistants, retrieval systems and intelligent workflows can be integrated into existing SaaS products, subject to architecture, security and tenant isolation requirements."
+      }
+    ]
+  },
+
+  "ai-integration": {
+    "process": [
+      {
+        "title": "Application and integration assessment",
+        "description": "Review your existing software architecture, APIs, data sources, user permissions and business objectives to identify suitable AI integration opportunities."
+      },
+      {
+        "title": "AI architecture and implementation",
+        "description": "Select suitable models, integration interfaces, retrieval strategies and application workflows based on your technical and operational requirements."
+      },
+      {
+        "title": "Validation and production rollout",
+        "description": "Evaluate response quality, application compatibility, security controls, latency and failure handling before introducing AI features into production."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can you integrate AI into our existing software?",
+        "answer": "Yes. AI capabilities can often be integrated through APIs and supporting services without rebuilding the entire application. The approach depends on your existing architecture and requirements."
+      },
+      {
+        "question": "How much do enterprise AI integration services cost?",
+        "answer": "Costs depend on application complexity, required AI capabilities, data integrations, model usage, security requirements and development scope. An estimate can be prepared after technical assessment."
+      },
+      {
+        "question": "Can you integrate OpenAI or Azure OpenAI into business applications?",
+        "answer": "Yes. Our engineering capabilities include integration with OpenAI and Azure OpenAI, subject to model availability, infrastructure requirements and organizational data-handling policies."
+      },
+      {
+        "question": "Can AI integration preserve existing user permissions?",
+        "answer": "AI integrations can incorporate application authentication, role-based permissions and document-level access controls. These controls must be designed and validated for the specific application."
+      },
+      {
+        "question": "Do we need to train our own AI model?",
+        "answer": "Not necessarily. Many business applications can use existing models combined with retrieval systems, structured prompts and application integrations. Custom model training should be evaluated only when justified by the requirements."
+      }
+    ]
+  },
+
+  "ai-agent-development": {
+    "process": [
+      {
+        "title": "Agent requirements and workflow assessment",
+        "description": "Identify the business tasks, required tools, data sources, user permissions and expected outcomes for the AI agent."
+      },
+      {
+        "title": "Agent architecture and development",
+        "description": "Design agent workflows, model integration, tool interfaces, execution limits, state management and appropriate human approval mechanisms."
+      },
+      {
+        "title": "Evaluation and production deployment",
+        "description": "Test task completion, tool selection, access controls, failure handling and operational performance before production rollout."
+      }
+    ],
+    "questions": [
+      {
+        "question": "What is the difference between an AI agent and a chatbot?",
+        "answer": "A chatbot primarily handles conversational interactions. An AI agent may also use approved tools, retrieve information, make workflow decisions and execute defined tasks within controlled boundaries."
+      },
+      {
+        "question": "Can AI agents integrate with existing business software?",
+        "answer": "Yes. AI agents can integrate with existing applications, databases and business systems through suitable APIs, authentication and permission controls."
+      },
+      {
+        "question": "How much does custom AI agent development cost?",
+        "answer": "Development costs depend on workflow complexity, model usage, required integrations, security requirements and deployment infrastructure. A project estimate can be prepared after assessing your requirements."
+      },
+      {
+        "question": "Can AI agents operate without human supervision?",
+        "answer": "The appropriate level of autonomy depends on the task and its risks. Sensitive actions should use defined permissions, validation, execution limits and human approvals where necessary."
+      },
+      {
+        "question": "Do all business AI applications need multiple agents?",
+        "answer": "No. A single agent or structured workflow may be more reliable and maintainable for many applications. Multi-agent architectures should be selected when they provide a clear benefit."
+      }
+    ]
+  },
+
+  "rag-development": {
+    "process": [
+      {
+        "title": "Data and requirements assessment",
+        "description": "Review your knowledge sources, document formats, user requirements, access permissions and expected AI use cases."
+      },
+      {
+        "title": "Retrieval architecture and development",
+        "description": "Design ingestion, embeddings, retrieval, model integration and application workflows around your enterprise requirements."
+      },
+      {
+        "title": "Evaluation and production integration",
+        "description": "Evaluate retrieval relevance, response grounding, access controls and operational requirements before production rollout."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How much does RAG development cost?",
+        "answer": "Costs depend on document volume, data integrations, retrieval complexity, security requirements, model usage and deployment infrastructure. We can prepare a project estimate after reviewing your requirements."
+      },
+      {
+        "question": "Can RAG work with private enterprise documents?",
+        "answer": "Yes. RAG systems can retrieve information from private knowledge sources when appropriate authentication, document permissions and data-handling controls are implemented."
+      },
+      {
+        "question": "Does RAG eliminate AI hallucinations?",
+        "answer": "RAG can improve response grounding by supplying relevant context, but it cannot guarantee completely accurate answers. Retrieval evaluation, response validation and appropriate human oversight remain important."
+      },
+      {
+        "question": "Can you integrate RAG into an existing application?",
+        "answer": "Yes. RAG capabilities can be integrated into existing applications through APIs and suitable authentication, retrieval and model integration architecture."
+      }
+    ]
+  },
+
   "custom-software-development": {
     process: [
       {
@@ -88,114 +357,96 @@ const guides: Record<string, BuyerGuide> = {
   },
 
   "web-saas-development": {
-    process: [
+    "process": [
       {
-        title: "Product discovery",
-        description:
-          "Define target users, essential product features, subscription requirements and the initial development scope.",
+        "title": "User and application discovery",
+        "description": "Review user requirements, business workflows, existing applications and interface requirements."
       },
       {
-        title: "Product architecture & development",
-        description:
-          "Develop frontend interfaces, backend services, database architecture and relevant authentication or billing integrations.",
+        "title": "Application design and development",
+        "description": "Build responsive interfaces, backend integrations and required application functionality."
       },
       {
-        title: "Launch & product improvement",
-        description:
-          "Validate core functionality, prepare the deployment environment and plan future product improvements based on user feedback.",
-      },
+        "title": "Validation and deployment",
+        "description": "Test application workflows, accessibility, responsive behavior and deployment requirements."
+      }
     ],
-    questions: [
+    "questions": [
       {
-        question: "How much does SaaS development cost?",
-        answer:
-          "SaaS development costs depend on product features, tenant architecture, subscription billing, integrations, user roles and infrastructure requirements.",
+        "question": "How much does custom web application development cost?",
+        "answer": "Costs depend on user interfaces, business functionality, backend requirements, integrations and deployment scope."
       },
       {
-        question: "Can you develop an MVP for a startup?",
-        answer:
-          "Yes. We can help define essential product features and develop an MVP designed to validate your business idea and support future development.",
+        "question": "Can you modernize our existing web application?",
+        "answer": "Yes. We can review existing interfaces, architecture and integrations to identify suitable modernization opportunities."
       },
       {
-        question: "Can you develop multi-tenant SaaS applications?",
-        answer:
-          "Yes. Our SaaS development capabilities include tenant-aware architecture, organization-specific configurations, authentication and role-based access controls.",
-      },
-    ],
+        "question": "Can you build customer portals and internal dashboards?",
+        "answer": "Yes. We develop customer-facing and internal business applications with appropriate authentication, permissions and data integrations."
+      }
+    ]
   },
 
   "enterprise-solutions": {
-    process: [
+    "process": [
       {
-        title: "Business process assessment",
-        description:
-          "Review departmental workflows, existing software, reporting requirements and required ERP or CRM modules.",
+        "title": "Enterprise requirements assessment",
+        "description": "Review departmental needs, existing applications, business information and integration requirements."
       },
       {
-        title: "Enterprise system development",
-        description:
-          "Develop business-specific modules, centralized data structures, access controls and required application integrations.",
+        "title": "Application architecture and development",
+        "description": "Develop business-specific application modules, interfaces, permissions and system integrations."
       },
       {
-        title: "Validation & implementation",
-        description:
-          "Validate operational workflows, reporting accuracy and integration requirements before planning implementation and rollout.",
-      },
+        "title": "Validation and phased rollout",
+        "description": "Validate operational functionality, reporting, data access and implementation requirements."
+      }
     ],
-    questions: [
+    "questions": [
       {
-        question: "How much does custom ERP development cost?",
-        answer:
-          "ERP development costs depend on the number of modules, business workflows, user roles, reporting requirements, data migration and third-party integrations.",
+        "question": "How much does enterprise software development cost?",
+        "answer": "Costs depend on required functionality, application complexity, integrations, security requirements and implementation scope."
       },
       {
-        question: "Can ERP software be customized for our business?",
-        answer:
-          "Yes. Custom ERP development allows modules, workflows, reporting and permissions to be designed around your organization's operational requirements.",
+        "question": "Do we need a complete ERP system or a dedicated enterprise application?",
+        "answer": "The appropriate solution depends on your operational requirements. A dedicated application may be sufficient when only specific departmental functions need improvement."
       },
       {
-        question: "Can you integrate ERP with our existing applications?",
-        answer:
-          "We can evaluate integration with existing CRM systems, databases, business applications and third-party APIs based on available interfaces and data requirements.",
-      },
-    ],
+        "question": "Can you modernize existing enterprise applications?",
+        "answer": "Yes. We can evaluate existing architecture, interfaces and integrations to identify suitable modernization opportunities."
+      }
+    ]
   },
 
   "business-automation": {
-    process: [
+    "process": [
       {
-        title: "Workflow discovery",
-        description:
-          "Identify repetitive tasks, manual approvals, document processing activities and disconnected business applications.",
+        "title": "Automation opportunity assessment",
+        "description": "Review manual processes, operational challenges and existing applications to identify suitable automation opportunities."
       },
       {
-        title: "Automation design & integration",
-        description:
-          "Define suitable rule-based or AI-powered workflows, application integrations and human review checkpoints.",
+        "title": "Prioritization and solution development",
+        "description": "Select appropriate automation techniques based on business value, process complexity and integration requirements."
       },
       {
-        title: "Monitoring & validation",
-        description:
-          "Evaluate workflow reliability, exception handling and operational visibility before introducing automation into business processes.",
-      },
+        "title": "Operational validation",
+        "description": "Evaluate process reliability, user requirements and operational outcomes before expanding automation."
+      }
     ],
-    questions: [
+    "questions": [
       {
-        question: "How much do AI automation services cost?",
-        answer:
-          "Automation costs depend on workflow complexity, document volumes, required integrations, AI model usage and monitoring requirements.",
+        "question": "Which business processes should we automate first?",
+        "answer": "Start with repetitive, well-defined activities where automation can reduce manual effort and improve operational consistency."
       },
       {
-        question: "Which business processes can be automated?",
-        answer:
-          "Potential use cases include document processing, internal approvals, recurring reports, data synchronization and information exchange between business applications.",
+        "question": "How much do business process automation services cost?",
+        "answer": "Costs depend on process complexity, existing applications, integration requirements and the required automation scope."
       },
       {
-        question: "Can automation include human approval?",
-        answer:
-          "Yes. Workflows can incorporate review checkpoints, approval rules and escalation mechanisms where business processes require human oversight.",
-      },
-    ],
+        "question": "Is AI necessary for business process automation?",
+        "answer": "No. Many predictable business processes can be automated using rules and software integrations. AI should be used where contextual analysis or unstructured information makes it appropriate."
+      }
+    ]
   },
 
   "cloud-devops": {

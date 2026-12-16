@@ -355,6 +355,12 @@ export default function Contact() {
 
             </div>
 
+            <p className={styles.help}>
+              We use these details only to respond to your inquiry and discuss your project.
+              We do not add you to a mailing list. See our{" "}
+              <a href="/privacy-policy">Privacy Policy</a>.
+            </p>
+
             <div
               className={styles.feedback}
               role="status"

@@ -3,6 +3,7 @@ import ContactHero from "./ContactHero";
 import ContactInformation from "./ContactInformation";
 import ContactStructuredData from "./ContactStructuredData";
 import Contact from "@/components/Contact";
+import { DiscoveryCallSection } from "@/components/DiscoveryCall";
 
 const description = "Contact Indovate Technologies to discuss custom software development, enterprise systems, AI integration, SaaS platforms and technology projects.";
 
@@ -55,6 +56,8 @@ export default function ContactPage() {
       <ContactStructuredData />
       <ContactHero />
       <ContactInformation />
+
+      <DiscoveryCallSection />
 
       <Contact />
     </>

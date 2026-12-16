@@ -8,71 +8,58 @@ const service: ServicePageData = {
 
   name: "Web Application & SaaS Development",
 
-  seoTitle: "Web & SaaS Development Services",
+  seoTitle: "Web Application Development Services",
 
-  seoDescription:
-    "Web and SaaS development services for startups and enterprises worldwide. Build custom web applications, MVPs and scalable multi-tenant SaaS products.",
+  seoDescription: "Custom web application development services for businesses worldwide. Build customer portals, dashboards, business applications and connected web platforms.",
 
-  headline:
-    "Custom web and SaaS development services.",
+  headline: "Custom web application development for businesses.",
 
-  introduction:
-    "Indovate Technologies provides web and SaaS development services for startups, growing businesses and enterprises worldwide. Our engineering team builds custom web applications, SaaS products, customer portals and multi-tenant platforms using modern frontend and backend technologies. From launching an MVP to scaling an existing product, we develop software around your users, business model and long-term growth requirements.",
+  introduction: "Indovate Technologies develops web applications for startups, growing businesses and enterprises worldwide. We build customer portals, internal business applications, dashboards and connected software platforms using modern frontend and backend technologies. For subscription-based products, our dedicated SaaS engineering services cover product architecture and commercial requirements.",
 
   offerings: [
     {
-      title: "Custom web application development",
-      description:
-        "Build responsive, database-driven web applications using frontend technologies such as React, Angular and Next.js, supported by maintainable backend architecture, REST APIs and database integrations.",
+      "title": "Custom web application development",
+      "description": "Develop responsive, database-driven web applications around your business requirements using maintainable frontend and backend architecture."
     },
     {
-      title: "SaaS product development services",
-      description:
-        "Develop SaaS products with subscription management, user authentication, business workflows, billing integrations and administrative capabilities aligned with your product requirements.",
+      "title": "Customer self-service portals",
+      "description": "Build customer portals for account management, document access, service requests and communication with your business."
     },
     {
-      title: "Multi-tenant SaaS development",
-      description:
-        "Design multi-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation, role-based access controls and organization-specific configurations.",
+      "title": "Internal business dashboards",
+      "description": "Develop administrative interfaces, operational dashboards and reporting applications connected to relevant business data."
     },
     {
-      title: "MVP development for SaaS products",
-      description:
-        "Build a minimum viable product (MVP) around your essential requirements, helping teams validate core functionality, gather user feedback and plan future product development.",
+      "title": "Frontend modernization",
+      "description": "Improve existing application interfaces using React, Angular and Next.js, with responsive layouts and maintainable components."
     },
     {
-      title: "Customer portal & dashboard development",
-      description:
-        "Develop customer self-service portals, administrative dashboards and reporting applications that connect business data with practical, user-friendly interfaces.",
+      "title": "Web application integrations",
+      "description": "Connect web applications with authenticated APIs, business systems, databases and supported third-party services."
     },
     {
-      title: "Authentication & payment integrations",
-      description:
-        "Integrate user authentication, role-based authorization, subscription billing, payment providers and third-party APIs according to application and business requirements.",
-    },
+      "title": "SaaS product engineering",
+      "description": "Explore dedicated SaaS development for subscription products, multi-tenant architecture and product launch requirements."
+    }
   ],
 
   useCases: [
     {
-      title: "Launching a SaaS product",
-      description:
-        "Build a subscription-based software platform with essential product features, customer accounts and a foundation for future development.",
+      "title": "Customer service portals",
+      "description": "Enable customers to access information, manage accounts and submit requests through a centralized application."
     },
     {
-      title: "Customer self-service portals",
-      description:
-        "Allow customers to manage accounts, access documents, submit requests and interact with your business through a centralized application.",
+      "title": "Internal administration platforms",
+      "description": "Provide authorized employees with interfaces for managing business records, requests and operational activities."
     },
     {
-      title: "Business dashboards",
-      description:
-        "Present operational information, reports and business metrics through interfaces connected to relevant application data.",
+      "title": "Business reporting dashboards",
+      "description": "Present relevant business information and operational metrics through connected web interfaces."
     },
     {
-      title: "Modernizing web applications",
-      description:
-        "Improve existing web applications through frontend modernization, backend improvements, responsive design and system integrations.",
-    },
+      "title": "Legacy web application modernization",
+      "description": "Improve outdated web interfaces, application integrations and frontend maintainability."
+    }
   ],
 
   technologies: [
@@ -94,6 +81,10 @@ const service: ServicePageData = {
 
   relatedServices: [
     {
+      name: "SaaS Product Development Services",
+      href: "/services/saas-product-development",
+    },
+    {
       name: "Custom Software Development",
       href: "/services/custom-software-development",
     },
@@ -111,11 +102,9 @@ const service: ServicePageData = {
     },
   ],
 
-  ctaTitle:
-    "Ready to build your web application or SaaS product?",
+  ctaTitle: "Ready to build your business web application?",
 
-  ctaDescription:
-    "Tell us about your product idea, target users, required features and expected launch timeline. Our engineering team can help you define your MVP scope, application architecture and SaaS product development roadmap.",
+  ctaDescription: "Tell us about your target users, business workflows, existing applications and required integrations. Our engineering team can help define your web application architecture and development scope.",
 };
 
 export const metadata = createServiceMetadata(service);

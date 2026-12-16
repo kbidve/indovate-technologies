@@ -406,3 +406,40 @@ export function trackProjectInquiry(): void {
     // Analytics must never interfere with a successful inquiry.
   }
 }
+
+export type DiscoveryCallPlacement =
+  | "home_hero"
+  | "contact_page"
+  | "navbar_desktop"
+  | "navbar_mobile";
+
+export function trackDiscoveryCallClick(
+  placement: DiscoveryCallPlacement
+): void {
+  try {
+    if (typeof window === "undefined") return;
+    if (getConsent() !== "accepted") return;
+    if (!initialized || !analyticsEnabled) return;
+
+    const id = getAnalyticsId();
+
+    if (!id) return;
+
+    const browser = window as AnalyticsWindow;
+
+    if (Reflect.get(browser, "ga-disable-" + id) === true) {
+      return;
+    }
+
+    if (typeof browser.gtag !== "function") return;
+
+    browser.gtag("event", "discovery_call_click", {
+      send_to: id,
+      cta_location: placement,
+      page_location:
+        window.location.origin + window.location.pathname,
+    });
+  } catch {
+    // Analytics must never prevent booking navigation.
+  }
+}

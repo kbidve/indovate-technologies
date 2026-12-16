@@ -30,6 +30,13 @@ const serviceNames: Record<ServiceSlug, string> = {
   "enterprise-solutions": "ERP & Enterprise Solutions",
   "business-automation": "Business Process Automation",
   "cloud-devops": "Cloud & DevOps",
+  "rag-development": "RAG Development Services",
+  "ai-agent-development": "AI Agent Development Services",
+  "ai-integration": "Enterprise AI Integration Services",
+  "saas-product-development": "SaaS Product Development Services",
+  "custom-erp-development": "Custom ERP Development Services",
+  "backend-development": "Backend Development Services",
+  "workflow-automation": "AI Workflow Automation Services",
 };
 
 const dateFormatter = new Intl.DateTimeFormat("en-GB", {

@@ -24,7 +24,14 @@ export type ServiceSlug =
   | "web-saas-development"
   | "enterprise-solutions"
   | "business-automation"
-  | "cloud-devops";
+  | "cloud-devops"
+  | "rag-development"
+  | "ai-agent-development"
+  | "ai-integration"
+  | "saas-product-development"
+  | "custom-erp-development"
+  | "backend-development"
+  | "workflow-automation";
 
 /* Article content structure */
 
@@ -67,10 +74,47 @@ export type InsightArticle =
 
 /* Content registry */
 
+const specializedArticleLinks: Partial<
+  Record<string, readonly ServiceSlug[]>
+> = {
+  "custom-software-vs-off-the-shelf-software": [
+    "backend-development"
+  ],
+  "rag-for-enterprise-knowledge-management": [
+    "rag-development"
+  ],
+  "how-to-integrate-ai-into-existing-business-applications": [
+    "ai-integration",
+    "ai-agent-development"
+  ],
+  "how-to-plan-and-build-a-saas-product": [
+    "saas-product-development",
+    "backend-development"
+  ],
+  "when-does-your-business-need-a-custom-erp-system": [
+    "custom-erp-development"
+  ],
+  "how-to-automate-business-processes-with-ai": [
+    "workflow-automation",
+    "ai-agent-development"
+  ],
+  "how-to-prepare-a-software-application-for-production": [
+    "backend-development"
+  ]
+};
+
 const articles: readonly InsightArticle[] = [
   ...initialInsights,
   ...additionalInsights,
-];
+].map(article => ({
+  ...article,
+  relatedServices: [
+    ...new Set<ServiceSlug>([
+      ...article.relatedServices,
+      ...(specializedArticleLinks[article.slug] ?? []),
+    ]),
+  ],
+}));
 
 /* Public article queries */
 

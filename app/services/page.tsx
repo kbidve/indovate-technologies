@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ServicesHero from "./ServicesHero";
 import ServiceDirectory from "./ServiceDirectory";
+import SpecializedServices from "./SpecializedServices";
 import BusinessSolutions from "./BusinessSolutions";
 import EngagementModels from "./EngagementModels";
 import ServicesCTA from "./ServicesCTA";
@@ -60,6 +61,7 @@ export default function ServicesPage() {
       <ServicesHero />
 
       <ServiceDirectory />
+      <SpecializedServices />
       <BusinessSolutions />
 
       <EngagementModels />

@@ -843,3 +843,148 @@
     backdrop-filter: none;
   }
 }
+
+
+/* Discovery-call navigation integration */
+
+.desktopActions {
+  display: none;
+}
+
+.mobileBooking {
+  margin-block: 16px 10px;
+}
+
+.mobileBooking:empty {
+  display: none;
+}
+
+.mobileBooking a {
+  width: 100%;
+  justify-content: center;
+  min-height: 48px;
+}
+
+@media (min-width: 1200px) {
+  .desktopActions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .desktopActions > a {
+    flex-shrink: 0;
+  }
+
+  .desktopActions a[data-discovery-call="navbar_desktop"] {
+    white-space: nowrap;
+    padding-inline: 16px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1499px) {
+  .desktopActions {
+    gap: 8px;
+  }
+
+  .desktopActions a[data-discovery-call="navbar_desktop"] {
+    padding-inline: 12px;
+  }
+
+  .desktopActions a[data-discovery-call="navbar_desktop"] span,
+  .desktopActions a[data-discovery-call="navbar_desktop"] svg:last-child {
+    display: none;
+  }
+}
+
+
+
+
+/* Compact isolated desktop CTAs */
+
+.fixedCtaSlot {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  .fixedCtaSlot {
+    display: flex;
+    position: relative;
+    flex: 0 0 auto;
+  }
+
+  .fixedCtaSlot > .fixedCtaSizer {
+    display: inline-flex;
+    visibility: hidden;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .compactCtaPair {
+    position: absolute;
+    inset-inline-start: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .compactCtaPair:has([data-discovery-call]) > a {
+    display: inline-flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    min-height: 42px;
+    height: 42px;
+    min-width: 0;
+    padding: 0 10px;
+    white-space: nowrap;
+    gap: 5px;
+  }
+
+  .compactCtaPair:has([data-discovery-call])
+  > a:not([data-discovery-call]) {
+    flex: 1;
+  }
+
+  .compactCtaPair:has([data-discovery-call])
+  > a:not([data-discovery-call]) svg {
+    display: none;
+  }
+
+  .compactCtaPair > a[data-discovery-call] {
+    flex: 0 0 42px;
+  }
+
+  .compactCtaPair > a[data-discovery-call] span,
+  .compactCtaPair > a[data-discovery-call] svg:last-child {
+    display: none;
+  }
+}
+
+@media (min-width: 1500px) {
+  .compactCtaPair:has([data-discovery-call]) {
+    width: calc(
+      100% + min(96px, max(0px, (100vw - 1380px) / 2))
+    );
+  }
+
+  .compactCtaPair:has([data-discovery-call]) > a {
+    flex: 1 1 0;
+    padding-inline: 8px;
+  }
+
+  .compactCtaPair > a[data-discovery-call] span {
+    display: inline;
+  }
+
+  .compactCtaPair > a[data-discovery-call] svg {
+    display: none;
+  }
+}

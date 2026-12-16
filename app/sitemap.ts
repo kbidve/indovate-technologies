@@ -15,11 +15,20 @@ const staticRoutes = [
   "/portfolio",
   "/services",
   "/services/custom-software-development",
+  "/services/backend-development",
   "/services/ai-development",
+  "/services/rag-development",
+  "/services/ai-agent-development",
+  "/services/ai-integration",
   "/services/web-saas-development",
+  "/services/saas-product-development",
   "/services/enterprise-solutions",
+  "/services/custom-erp-development",
   "/services/business-automation",
-  "/services/cloud-devops"
+  "/services/workflow-automation",
+  "/services/cloud-devops",
+  "/services/ai-document-assistant",
+  "/services/api-crm-integrations"
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

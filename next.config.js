@@ -2,6 +2,10 @@
 const nextConfig = {
   reactStrictMode: true,
 
+  experimental: {
+    cpus: 2,
+  },
+
   poweredByHeader: false,
 
   async headers() {

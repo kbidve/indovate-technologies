@@ -1,0 +1,79 @@
+.section {
+  padding-block: clamp(32px, 5vw, 72px);
+  scroll-margin-top: 110px;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 48px);
+  padding: clamp(20px, 4vw, 48px);
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 20px;
+}
+
+.content,
+.actions {
+  min-width: 0;
+}
+
+.description {
+  max-width: 65ch;
+  margin-block: 16px;
+  line-height: 1.7;
+}
+
+.meeting {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.bookingLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal;
+  text-align: center;
+}
+
+.bookingLink svg {
+  flex-shrink: 0;
+}
+
+.note {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  max-width: 40ch;
+}
+
+.inquiryLink {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .actions .bookingLink {
+    width: 100%;
+  }
+}

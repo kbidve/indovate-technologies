@@ -8,76 +8,58 @@ const service: ServicePageData = {
 
   name: "Business Process Automation",
 
-  seoTitle: "AI & Business Process Automation Services",
+  seoTitle: "Business Process Automation & AI Services",
 
-  seoDescription:
-    "Automate business operations with AI automation services, document processing, workflow automation and ERP integrations. Discuss your project with us.",
+  seoDescription: "Business process automation services to reduce repetitive work, connect business systems and improve operational efficiency using rules and AI where appropriate.",
 
-  headline:
-    "AI automation services for business operations.",
+  headline: "Business process automation services for operational efficiency.",
 
-  introduction:
-    "Indovate Technologies provides AI automation and business process automation services for companies worldwide. We help businesses reduce repetitive manual work, streamline approval processes, automate document processing and connect existing applications. Our solutions combine rule-based automation with AI-powered workflows where appropriate, supported by monitoring and human oversight.",
+  introduction: "Indovate Technologies helps businesses worldwide identify and automate repetitive operational processes. We evaluate manual work, disconnected applications and inefficient information exchange to develop practical automation solutions. Our approach combines business rules, software integrations and AI automation where appropriate, with dedicated workflow engineering for complex multi-step processes.",
 
   offerings: [
     {
-      title: "Business workflow automation services",
-      description:
-        "Automate business workflows for internal requests, task assignments, notifications, operational activities and information exchange between departments.",
+      "title": "Business process assessment",
+      "description": "Identify repetitive work, manual information exchange and operational bottlenecks that may benefit from automation."
     },
     {
-      title: "AI automation & workflow orchestration",
-      description:
-        "Develop AI-powered automation workflows using tools such as LangChain and LangGraph to retrieve information, execute approved tools and coordinate multi-step business processes.",
+      "title": "Rule-based business automation",
+      "description": "Automate predictable business activities using defined rules, application events and structured data processing."
     },
     {
-      title: "Intelligent document processing",
-      description:
-        "Automate document processing for invoices, reports and business records through document ingestion, classification, information extraction, summarization and application integration.",
+      "title": "AI automation solutions",
+      "description": "Apply AI capabilities to appropriate business processes involving documents, contextual information and language understanding."
     },
     {
-      title: "Business application integration",
-      description:
-        "Connect ERP systems, CRM platforms, existing applications and third-party services through REST APIs, webhooks and automated data exchange.",
+      "title": "Business system connectivity",
+      "description": "Connect existing ERP, CRM and business applications to reduce repeated manual data entry."
     },
     {
-      title: "Automated approval workflows",
-      description:
-        "Automate approval processes using business rules, approval sequences, human review checkpoints and escalation mechanisms aligned with organizational requirements.",
+      "title": "Operational reporting automation",
+      "description": "Automate the collection and preparation of recurring business information for operational review."
     },
     {
-      title: "Scheduled tasks & background processing",
-      description:
-        "Automate recurring operations, scheduled reporting, data synchronization and background processing using task queues and scheduling tools such as Celery and Redis.",
-    },
-    {
-      title: "Workflow monitoring & audit trails",
-      description:
-        "Implement workflow monitoring, execution tracking, error handling, retry mechanisms and audit trails to help teams maintain reliable business automation systems.",
-    },
+      "title": "Custom workflow engineering",
+      "description": "Explore dedicated workflow automation services for multi-step processes, approvals, orchestration and exception handling."
+    }
   ],
 
   useCases: [
     {
-      title: "Document and invoice processing",
-      description:
-        "Extract relevant information from business documents, validate required fields and route records for review or integration into existing systems.",
+      "title": "Reducing repeated data entry",
+      "description": "Connect business applications to minimize unnecessary manual transfer of operational information."
     },
     {
-      title: "Internal approval processes",
-      description:
-        "Streamline purchase requests, expense approvals, employee requests and other internal processes through structured digital workflows.",
+      "title": "Improving departmental efficiency",
+      "description": "Identify repetitive departmental activities and introduce suitable automation to support business teams."
     },
     {
-      title: "Automated reporting",
-      description:
-        "Collect information from connected business applications and generate recurring reports for operational review and decision-making.",
+      "title": "Recurring operational reporting",
+      "description": "Reduce manual report preparation by collecting information from approved business data sources."
     },
     {
-      title: "Connected application workflows",
-      description:
-        "Synchronize information between ERP, CRM, customer portals and other business applications without requiring repeated manual data entry.",
-    },
+      "title": "Connecting disconnected applications",
+      "description": "Improve information exchange between existing business systems through maintainable integrations."
+    }
   ],
 
   technologies: [
@@ -96,6 +78,10 @@ const service: ServicePageData = {
   ],
 
   relatedServices: [
+    {
+      name: "AI Workflow Automation Services",
+      href: "/services/workflow-automation",
+    },
     {
       name: "AI & Generative AI Development",
       href: "/services/ai-development",
@@ -118,11 +104,9 @@ const service: ServicePageData = {
     },
   ],
 
-  ctaTitle:
-    "Ready to automate your business operations?",
+  ctaTitle: "Ready to improve your business processes?",
 
-  ctaDescription:
-    "Tell us which business processes consume your team's time, which applications you use and what outcomes you want to achieve. Our engineering team can help identify automation opportunities and define a practical implementation plan.",
+  ctaDescription: "Tell us which manual activities consume your team's time, which business systems you use and what operational improvements you need. Our engineering team can help identify suitable automation opportunities and implementation priorities.",
 };
 
 export const metadata = createServiceMetadata(service);

@@ -93,6 +93,18 @@ const service: ServicePageData = {
 
   relatedServices: [
     {
+      name: "Enterprise AI Integration Services",
+      href: "/services/ai-integration",
+    },
+    {
+      name: "AI Agent Development Services",
+      href: "/services/ai-agent-development",
+    },
+    {
+      name: "Enterprise RAG Development Services",
+      href: "/services/rag-development",
+    },
+    {
       name: "Custom Software Development",
       href: "/services/custom-software-development",
     },

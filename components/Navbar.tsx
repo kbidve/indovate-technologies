@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { DiscoveryCallLink } from "./DiscoveryCall";
 import BrandLogo from "./BrandLogo";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -409,7 +410,17 @@ function Navigation({
           })}
         </nav>
 
-        <Link
+        <div className={styles.fixedCtaSlot}>
+          <span
+            className={`iv-button-primary ${styles.desktopCta} ${styles.fixedCtaSizer}`}
+            aria-hidden="true"
+          >
+            Discuss Your Project
+            <FiArrowRight size={18} aria-hidden="true" />
+          </span>
+
+          <div className={styles.compactCtaPair}>
+            <Link
           href="/contact"
           className={`iv-button-primary ${styles.desktopCta}`}
           onClick={closeNavigation}
@@ -421,6 +432,13 @@ function Navigation({
             aria-hidden="true"
           />
         </Link>
+
+            <DiscoveryCallLink
+            placement="navbar_desktop"
+            onNavigate={closeNavigation}
+          />
+          </div>
+        </div>
 
         <button
           ref={mobileButton}
@@ -522,6 +540,13 @@ function Navigation({
               </div>
             );
           })}
+
+          <div className={styles.mobileBooking}>
+            <DiscoveryCallLink
+              placement="navbar_mobile"
+              onNavigate={closeNavigation}
+            />
+          </div>
 
           <Link
             href="/contact"
