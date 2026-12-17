@@ -158,15 +158,15 @@ export default function FeaturedWork() {
         <div className={styles.bottom}>
 
           <p>
-            Explore more of our work across SaaS platforms,
-            web applications and business automation.
+            Read our case studies on Qualibuddy, Livo EPMS,
+            Hitachi iQ Studio and The Leadership Thread.
           </p>
 
           <Link
-            href="/portfolio"
+            href="/portfolio#case-studies"
             className={styles.link}
           >
-            Explore all work
+            Explore case studies
             <FiArrowUpRight
               size={18}
               aria-hidden="true"

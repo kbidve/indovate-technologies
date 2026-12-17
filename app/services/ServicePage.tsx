@@ -3,6 +3,7 @@ import { FiArrowRight } from "react-icons/fi";
 import type { Metadata } from "next";
 
 import RelatedInsights from "./RelatedInsights";
+import RelatedCaseStudies from "./RelatedCaseStudies";
 import ServiceBuyerGuide from "./ServiceBuyerGuide";
 
 import styles from "./ServicePage.module.css";
@@ -299,6 +300,8 @@ export default function ServicePage({
       </section>
 
       <ServiceBuyerGuide serviceSlug={service.slug} />
+
+      <RelatedCaseStudies serviceSlug={service.slug} />
 
       <RelatedInsights serviceSlug={service.slug} />
 

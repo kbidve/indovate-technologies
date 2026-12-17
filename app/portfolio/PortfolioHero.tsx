@@ -44,10 +44,10 @@ export default function PortfolioHero() {
         <div className={styles.actions}>
 
           <Link
-            href="#featured-projects"
+            href="#case-studies"
             className="iv-button-primary"
           >
-            Explore Our Work
+            Explore Case Studies
             <FiArrowDown size={18} aria-hidden="true" />
           </Link>
 

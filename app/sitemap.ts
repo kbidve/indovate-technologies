@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { caseStudies, getCaseStudyPath } from "@/lib/case-studies";
 
 import {
   getPublishedArticles,
@@ -36,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes = [
     ...staticRoutes,
+    ...caseStudies.map(study => getCaseStudyPath(study.slug)),
     ...(articles.length > 0 ? ["/blog"] : []),
     ...articles.map(article =>
       getArticlePath(article.slug)
