@@ -95,6 +95,8 @@
 .actions a { gap: 9px; max-width: 100%; text-align: center; }
 .actions svg { flex-shrink: 0; }
 .caption, .figure figcaption { color: var(--iv-muted); font-size: 13px; line-height: 1.6; margin-top: 10px; }
+.downloadLink { display: inline-flex; align-items: center; gap: 5px; color: var(--iv-text, inherit); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.downloadLink:hover, .downloadLink:focus-visible { color: var(--iv-accent, #f97316); }
 .figure { margin: 0; min-width: 0; }
 .figure img { border: 1px solid var(--iv-border); border-radius: 12px; }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 38px 0 0; padding: 22px; border: 1px solid var(--iv-border); border-radius: 10px; background: var(--iv-surface); }

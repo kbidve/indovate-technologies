@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { FiArrowRight, FiDownload, FiExternalLink } from "react-icons/fi";
+import { FiArrowRight, FiBookOpen, FiDownload, FiExternalLink } from "react-icons/fi";
 import { caseStudies, getCaseStudy, getCaseStudyImage, getCaseStudyPath, getCaseStudyPdf } from "@/lib/case-studies";
 import styles from "../CaseStudies.module.css";
 
@@ -83,11 +83,16 @@ export default async function CaseStudyPage({ params }: PageProps) {
               <p className={styles.intro}>{study.summary}</p>
               <div className={styles.actions}>
                 <Link href="/contact" className="iv-button-primary">Discuss Your Project <FiArrowRight aria-hidden="true" /></Link>
-                <a href={getCaseStudyPdf(study.slug)} download className="iv-button-secondary">
-                  <FiDownload aria-hidden="true" /> Download PDF
+                <a href={getCaseStudyPdf(study.slug)} target="_blank" rel="noopener noreferrer" className="iv-button-secondary" aria-label={`View ${study.name} case study PDF (opens in a new tab)`}>
+                  <FiBookOpen aria-hidden="true" /> View Case Study
                 </a>
               </div>
-              <p className={styles.caption}>5-page case study · {study.pdfSize}</p>
+              <p className={styles.caption}>
+                5-page case study · {study.pdfSize} ·{" "}
+                <a href={getCaseStudyPdf(study.slug)} download className={styles.downloadLink} aria-label={`Download ${study.name} case study PDF (${study.pdfSize})`}>
+                  <FiDownload aria-hidden="true" /> Download PDF
+                </a>
+              </p>
             </div>
             <figure className={styles.figure}>
               <Image src={getCaseStudyImage(study.slug)} alt={study.imageAlt} width={836} height={469} sizes="(max-width: 850px) 100vw, 50vw" className={styles.cover} preload />
