@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import PortfolioHero from "./PortfolioHero";
+import CaseStudyGallery from "./CaseStudyGallery";
 import BelsioShowcase from "./BelsioShowcase";
 import AICompanionShowcase from "./AICompanionShowcase";
 import EngineeringWork from "./EngineeringWork";
 import PortfolioCTA from "./PortfolioCTA";
 import PortfolioStructuredData from "./PortfolioStructuredData";
 
-const description = "Explore our software development portfolio, featuring representative ERP platforms, enterprise AI systems, SaaS applications and business automation.";
+const description = "Explore Indovate’s engineering portfolio and case studies across real estate ERP, enterprise RAG, AI agents and specialist healthcare software.";
 
 export const metadata: Metadata = {
   title: {
@@ -55,6 +56,7 @@ export default function PortfolioPage() {
     <>
       <PortfolioStructuredData />
       <PortfolioHero />
+      <CaseStudyGallery />
       <BelsioShowcase />
       <AICompanionShowcase />
 

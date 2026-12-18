@@ -318,7 +318,7 @@
     var(--iv-surface);
 }
 
-.project:nth-child(2) .identity {
+.project:nth-child(even) .identity {
   background:
     radial-gradient(
       ellipse at 90% 10%,
@@ -433,7 +433,7 @@
       var(--iv-surface);
   }
 
-  .project:nth-child(2) .identity {
+  .project:nth-child(even) .identity {
     background:
       radial-gradient(
         ellipse at 90% 10%,
@@ -489,4 +489,42 @@
   .project:hover {
     transform: none;
   }
+}
+
+/* Whole card is clickable: the title link stretches over the card */
+
+.project .identity {
+  position: static;
+}
+
+.project {
+  cursor: pointer;
+}
+
+.projectLink::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.project:hover .projectLink,
+.project:focus-within .projectLink {
+  color: var(--iv-accent);
+}
+
+.project:hover .projectLink::after,
+.project:focus-within .projectLink::after {
+  color: var(--iv-accent);
+}
+
+.projectLink:focus-visible {
+  outline: none;
+}
+
+.projectLink:focus-visible::before {
+  outline: 3px solid var(--iv-accent);
+  outline-offset: -3px;
+  border-radius: 14px;
 }

@@ -147,6 +147,11 @@ export const navigationMenus: NavigationMenu[] = [
         title: "Featured Projects",
         links: [
           {
+            label: "Engineering Case Studies",
+            href: "/portfolio#case-studies",
+            description: "Explore our project delivery and contribution case studies.",
+          },
+          {
             label: "Belsio ERP Platform",
             href: "/portfolio#belsio-erp",
             description:
