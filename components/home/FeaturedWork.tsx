@@ -106,6 +106,16 @@ export default function FeaturedWork() {
 
             <div className={styles.identity}>
 
+              <div className={`${styles.brand} ${styles.brandTall}`}>
+                <Image
+                  src="/Images/qualityai_logo.png"
+                  alt=""
+                  width={134}
+                  height={80}
+                  unoptimized
+                />
+              </div>
+
               <p className={styles.category}>
                 Generative AI
               </p>
@@ -159,6 +169,16 @@ export default function FeaturedWork() {
           <article className={styles.project}>
 
             <div className={styles.identity}>
+
+              <div className={`${styles.brand} ${styles.brandCover}`}>
+                <Image
+                  src="/Images/hitachi_iq_studio.webp"
+                  alt=""
+                  width={300}
+                  height={258}
+                  unoptimized
+                />
+              </div>
 
               <p className={styles.category}>
                 Enterprise AI
