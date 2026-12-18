@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
 
+import { getCaseStudyPath } from "@/lib/case-studies";
+
 import styles from "./FeaturedWork.module.css";
 
 export default function FeaturedWork() {
@@ -105,6 +107,113 @@ export default function FeaturedWork() {
             <div className={styles.identity}>
 
               <p className={styles.category}>
+                Generative AI
+              </p>
+
+              <h3>
+                <Link
+                  href={getCaseStudyPath("qualibuddy")}
+                  className={styles.projectLink}
+                >
+                  Qualibuddy
+                </Link>
+              </h3>
+
+              <p className={styles.note}>
+                End-to-end development
+              </p>
+
+            </div>
+
+            <div className={styles.details}>
+
+              <p className={styles.description}>
+                An enterprise knowledge assistant that brings
+                approved internal content into a
+                retrieval-grounded conversational search
+                experience.
+              </p>
+
+              <dl className={styles.scope}>
+                <div>
+                  <dt>Engineering scope</dt>
+                  <dd>
+                    Knowledge ingestion, retrieval-grounded
+                    answers, document assistance and
+                    enterprise governance.
+                  </dd>
+                </div>
+
+                <div>
+                  <dt>Technology</dt>
+                  <dd>
+                    Azure OpenAI, Azure AI Search, SharePoint
+                  </dd>
+                </div>
+              </dl>
+
+            </div>
+
+          </article>
+
+          <article className={styles.project}>
+
+            <div className={styles.identity}>
+
+              <p className={styles.category}>
+                Enterprise AI
+              </p>
+
+              <h3>
+                <Link
+                  href={getCaseStudyPath("hitachi-iq-studio")}
+                  className={styles.projectLink}
+                >
+                  Hitachi iQ Studio
+                </Link>
+              </h3>
+
+              <p className={styles.note}>
+                Project contribution
+              </p>
+
+            </div>
+
+            <div className={styles.details}>
+
+              <p className={styles.description}>
+                A contribution to an enterprise AI initiative
+                focused on agent development, data
+                connectivity and governance, helping move
+                AI from pilots to operational workflows.
+              </p>
+
+              <dl className={styles.scope}>
+                <div>
+                  <dt>Engineering scope</dt>
+                  <dd>
+                    AI agent design, enterprise connectivity,
+                    model orchestration and governed operation.
+                  </dd>
+                </div>
+
+                <div>
+                  <dt>Technology</dt>
+                  <dd>
+                    RAG, vector databases, MCP
+                  </dd>
+                </div>
+              </dl>
+
+            </div>
+
+          </article>
+
+          <article className={styles.project}>
+
+            <div className={styles.identity}>
+
+              <p className={styles.category}>
                 Artificial Intelligence
               </p>
 
@@ -158,8 +267,8 @@ export default function FeaturedWork() {
         <div className={styles.bottom}>
 
           <p>
-            Read our case studies on Qualibuddy, Livo EPMS,
-            Hitachi iQ Studio and The Leadership Thread.
+            Read our case studies on Livo EPMS,
+            The Leadership Thread and more.
           </p>
 
           <Link
