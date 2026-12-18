@@ -34,14 +34,16 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/Images/indovate-brand-logo.png",
+        url: "/Images/og-indovate.png",
+        width: 1200,
+        height: 630,
         alt: "Indovate Technologies",
       },
     ],
   },
 
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
 
     title:
       "Software Development & AI Services | Indovate Technologies",
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
     description,
 
     images: [
-      "/Images/indovate-brand-logo.png",
+      "/Images/og-indovate.png",
     ],
   },
 };

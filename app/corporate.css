@@ -550,7 +550,7 @@
 .iv-client-track {
   display: flex;
   width: max-content;
-  animation: iv-client-scroll 28s linear infinite;
+  animation: iv-client-scroll 42s linear infinite;
 }
 
 .iv-client-group {
@@ -929,4 +929,27 @@ body:has(#iv-motion-toggle[aria-pressed="true"])
 body:has(#iv-motion-toggle[aria-pressed="true"])
 .iv-client-group-duplicate {
   display: none;
+}
+
+
+/* Client logo variants: stacked logo (tall) and full-bleed image (cover) */
+
+.iv-client-group .iv-client-logo-tall {
+  padding-block: 8px;
+}
+
+.iv-client-group .iv-client-logo-tall .iv-client-image {
+  height: 62px;
+}
+
+.iv-client-group .iv-client-logo-cover {
+  padding: 0;
+  overflow: hidden;
+}
+
+.iv-client-group .iv-client-logo-cover .iv-client-image {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
 }
