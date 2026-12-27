@@ -3,6 +3,7 @@ import { FiArrowRight } from "react-icons/fi";
 import type { Metadata } from "next";
 
 import RelatedInsights from "./RelatedInsights";
+import RelatedCaseStudies from "./RelatedCaseStudies";
 import ServiceBuyerGuide from "./ServiceBuyerGuide";
 
 import styles from "./ServicePage.module.css";
@@ -59,17 +60,19 @@ export function createServiceMetadata(
       locale: "en_IN",
       images: [
         {
-          url: "/Images/indovate-brand-logo.png",
+          url: "/Images/og-indovate.png",
+          width: 1200,
+          height: 630,
           alt: "Indovate Technologies",
         },
       ],
     },
 
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       description: service.seoDescription,
-      images: ["/Images/indovate-brand-logo.png"],
+      images: ["/Images/og-indovate.png"],
     },
   };
 }
@@ -299,6 +302,8 @@ export default function ServicePage({
       </section>
 
       <ServiceBuyerGuide serviceSlug={service.slug} />
+
+      <RelatedCaseStudies serviceSlug={service.slug} />
 
       <RelatedInsights serviceSlug={service.slug} />
 

@@ -1,3 +1,5 @@
+import { caseStudies, getCaseStudyPath } from "@/lib/case-studies";
+
 const siteUrl = "https://www.indovatetechnologies.com";
 
 const breadcrumbSchema = {
@@ -21,13 +23,26 @@ const breadcrumbSchema = {
   ],
 };
 
+const caseStudyList = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": `${siteUrl}/portfolio#case-studies`,
+  name: "Engineering case studies",
+  itemListElement: caseStudies.map((study, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: study.name,
+    url: siteUrl + getCaseStudyPath(study.slug),
+  })),
+};
+
 export default function PortfolioStructuredData() {
   return (
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{
         __html: JSON.stringify(
-          breadcrumbSchema
+          [breadcrumbSchema, caseStudyList]
         ).replace(/</g, "\\u003c"),
       }}
     />

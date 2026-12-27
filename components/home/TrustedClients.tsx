@@ -2,7 +2,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
 
-const clients = [
+type Client = {
+  name: string;
+  logo: string;
+  focus: string;
+  variant?: "tall" | "cover";
+};
+
+const clients: Client[] = [
   {
     name: "Apisec",
     logo: "/Images/Apisec_Logo.svg",
@@ -22,6 +29,18 @@ const clients = [
     name: "Fluence",
     logo: "/Images/fluence_logo.svg",
     focus: "Software workflows and integration",
+  },
+  {
+    name: "Qualibuddy",
+    logo: "/Images/qualityai_logo.png",
+    focus: "Enterprise knowledge assistant and RAG",
+    variant: "tall",
+  },
+  {
+    name: "Hitachi iQ Studio",
+    logo: "/Images/hitachi_iq_studio.webp",
+    focus: "Enterprise AI agents and governance",
+    variant: "cover",
   },
 ];
 
@@ -78,12 +97,20 @@ export default function TrustedClients() {
                       key={client.name}
                       className="iv-client-card"
                     >
-                      <div className="iv-client-logo">
+                      <div
+                        className={`iv-client-logo${
+                          client.variant
+                            ? ` iv-client-logo-${client.variant}`
+                            : ""
+                        }`}
+                      >
                         <Image
                           src={client.logo}
                           alt={
                             copy === 0
-                              ? `${client.name} logo`
+                              ? client.variant === "cover"
+                                ? `${client.name} illustration`
+                                : `${client.name} logo`
                               : ""
                           }
                           width={180}
