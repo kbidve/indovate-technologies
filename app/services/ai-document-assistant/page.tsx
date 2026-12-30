@@ -8,11 +8,11 @@ const service: ServicePageData = {
 
   name: "AI Document Assistant",
 
-  seoTitle: "AI Assistant for Your Company Documents",
+  seoTitle: "AI Document Assistant for Policies and Manuals",
 
-  seoDescription: "Staff ask questions in plain English and get answers from your own policies and documents, each with its source. Designed, built and integrated by Indovate Technologies.",
+  seoDescription: "An AI document assistant that answers staff questions from your own policies and manuals, with the source shown for every answer. Discuss a pilot with us.",
 
-  headline: "Answers from your own documents, with the source shown.",
+  headline: "An AI document assistant that answers from your own documents, with the source shown.",
 
   introduction: "Your team loses time searching policies, manuals and past proposals. Indovate Technologies builds an AI assistant that answers only from your documents, shows the passage each answer came from, and hands the question to a person when the documents do not contain the answer. Each project starts with a review of the questions people actually ask and the documents that answer them.",
 

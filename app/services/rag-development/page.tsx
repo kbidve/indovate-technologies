@@ -11,7 +11,7 @@ const service: ServicePageData = {
   seoTitle: "Enterprise RAG Development Services",
 
   seoDescription:
-    "Build custom RAG solutions with enterprise document retrieval, vector search, LLM integration and access controls. Discuss your RAG project with us.",
+    "RAG development for enterprise documents: retrieval, vector search, LLM integration and access controls, so answers come with sources. Talk to us.",
 
   headline:
     "Custom RAG development services for enterprise AI.",

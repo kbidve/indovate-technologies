@@ -8,9 +8,9 @@ const service: ServicePageData = {
 
   name: "Business Process Automation",
 
-  seoTitle: "Business Process Automation & AI Services",
+  seoTitle: "Business Process Automation Services with AI",
 
-  seoDescription: "Business process automation services to reduce repetitive work, connect business systems and improve operational efficiency using rules and AI where appropriate.",
+  seoDescription: "Business process automation that cuts repetitive work and connects your systems, using rules and AI where they fit. Discuss the processes you want to fix.",
 
   headline: "Business process automation services for operational efficiency.",
 

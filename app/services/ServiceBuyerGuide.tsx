@@ -485,6 +485,140 @@ const guides: Record<string, BuyerGuide> = {
       },
     ],
   },
+
+  "white-label-development": {
+    process: [
+      {
+        title: "Brief and NDA",
+        description:
+          "You share the requirement, and we sign an NDA first if you need one.",
+      },
+      {
+        title: "Scoping",
+        description:
+          "We ask the technical questions, flag risks and suggest a scope. Where requirements are unclear, we suggest a short discovery or proof of concept first.",
+      },
+      {
+        title: "Estimate and proposal",
+        description:
+          "You receive a written scope, timeline and quote that you can adapt and present to your client.",
+      },
+      {
+        title: "Build",
+        description:
+          "We work in short cycles with working builds you can review. Changes are agreed before they are added to the scope.",
+      },
+      {
+        title: "Testing",
+        description:
+          "We test features, integrations and, for AI work, answer quality against agreed questions.",
+      },
+      {
+        title: "Deployment and handover",
+        description:
+          "We deploy to the agreed environment and hand over the code, credentials and documentation under your brand, with optional maintenance and support afterwards.",
+      },
+    ],
+    questions: [
+      {
+        question: "Will my client know you are involved?",
+        answer:
+          "Not unless you tell them. We work through your team, under your brand, and we do not contact your client directly unless you ask us to.",
+      },
+      {
+        question: "Who owns the code?",
+        answer:
+          "Your agency or your client, as set out in the contract. You receive the source code and documentation at handover.",
+      },
+      {
+        question: "Will you sign an NDA before we share a brief?",
+        answer:
+          "Yes. We can sign an NDA before you share any project details.",
+      },
+      {
+        question: "Can we start with a small project?",
+        answer:
+          "Yes. Many agencies prefer to test a partner on a small, well-defined piece of work first, such as a single integration or a proof of concept.",
+      },
+      {
+        question: "Do you build AI features, or only websites and apps?",
+        answer:
+          "Both. Alongside web applications, we build AI document assistants, RAG systems, AI agents and workflow automation, and we can add AI features to software a client already has.",
+      },
+      {
+        question: "How do you price white-label work?",
+        answer:
+          "Each project is quoted from its scope, so there are no list prices. Fixed-price projects, hourly work, monthly retainers, dedicated developers or teams and proofs of concept are all possible.",
+      },
+    ],
+  },
+
+  "computer-vision": {
+    process: [
+      {
+        title: "Use-case call",
+        description:
+          "We discuss the task, the categories and where the result needs to go.",
+      },
+      {
+        title: "Data review",
+        description:
+          "We look at a sample of your images and flag problems early: unclear categories, too few examples of some classes, or images that differ from real conditions.",
+      },
+      {
+        title: "Proof of concept",
+        description:
+          "We train a first model and report accuracy for each category, including where it gets confused.",
+      },
+      {
+        title: "Build and integration",
+        description:
+          "We improve the model, build the API and any review screen, and connect it to your system.",
+      },
+      {
+        title: "Testing",
+        description:
+          "We test the model on images it has never seen and agree with you what level of performance is acceptable before go-live.",
+      },
+      {
+        title: "Deployment and support",
+        description:
+          "We deploy to the agreed environment and hand over the code, model and documentation, with optional support including retraining.",
+      },
+    ],
+    questions: [
+      {
+        question: "How many images do we need?",
+        answer:
+          "It depends on how many categories you have and how different they look. Because we fine-tune pre-trained models, a proof of concept can often start with a modest sample per category. The data review tells you whether you have enough before you spend more.",
+      },
+      {
+        question: "How accurate will the model be?",
+        answer:
+          "We cannot promise a number before seeing your images. We measure accuracy for each category on images the model has not seen, show you where it makes mistakes, and agree an acceptable level with you before go-live.",
+      },
+      {
+        question: "Can it work with our existing software?",
+        answer:
+          "Yes. The model sits behind an API, so any system that can send an image over HTTP can use it.",
+      },
+      {
+        question: "Can it run on our own servers rather than in the cloud?",
+        answer:
+          "Yes. The ONNX model and the Docker service can run on your own infrastructure.",
+      },
+      {
+        question: "What happens when the model is unsure?",
+        answer:
+          "Every prediction comes with a confidence score. Results below an agreed threshold can be sent to a person for review instead of being acted on automatically.",
+      },
+      {
+        question: "How is a computer vision project priced?",
+        answer:
+          "Each project is quoted from its scope. Many start with a fixed-scope proof of concept, followed by a build priced once the data and integration are understood.",
+      },
+    ],
+  },
 };
 
 export default function ServiceBuyerGuide({

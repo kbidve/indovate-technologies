@@ -6,7 +6,7 @@ import ServicePage, {
 const service: ServicePageData = {
   "slug": "custom-erp-development",
   "name": "Custom ERP Development Services",
-  "seoTitle": "Custom ERP Software Development Company",
+  "seoTitle": "Custom ERP Development for Your Operations",
   "seoDescription": "Build custom ERP software for finance, inventory, business operations, reporting and enterprise integrations. Discuss your ERP development requirements.",
   "headline": "Custom ERP software development for your business operations.",
   "introduction": "Indovate Technologies develops custom enterprise resource planning software designed around your organization's operational requirements. Our ERP development services help businesses connect departmental workflows, centralize business data, manage user permissions and integrate existing applications through maintainable software architecture.",

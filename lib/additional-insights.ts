@@ -13,7 +13,7 @@ export const additionalInsights: readonly PublishedInsight[] = [
       "Learn how to introduce artificial intelligence into existing software through focused use cases, secure integrations and measurable business objectives.",
 
     seoTitle:
-      "How to Integrate AI into Applications",
+      "How to Integrate AI into Existing Business Apps",
 
     seoDescription:
       "Explore how businesses can integrate AI into existing applications using APIs, enterprise data, secure architecture and measurable evaluation.",
@@ -242,10 +242,10 @@ export const additionalInsights: readonly PublishedInsight[] = [
       "Identify when disconnected applications, manual workflows and specialized operational requirements may justify a custom enterprise resource planning solution.",
 
     seoTitle:
-      "When Do You Need a Custom ERP System?",
+      "When Does Your Business Need a Custom ERP?",
 
     seoDescription:
-      "Evaluate whether custom ERP development is appropriate for your business based on workflows, data integration, operational requirements and implementation costs.",
+      "Find out when custom ERP development makes sense for your business, based on workflows, data integration, operational needs and cost. Read the guide.",
 
     category: "enterprise-solutions",
 
@@ -361,7 +361,7 @@ export const additionalInsights: readonly PublishedInsight[] = [
       "Explore how businesses can combine software integrations, workflow automation and AI to improve repetitive operational tasks with appropriate human oversight.",
 
     seoTitle:
-      "Automating Business Processes with AI",
+      "How to Automate Business Processes with AI",
 
     seoDescription:
       "Learn how to identify business automation opportunities, integrate AI into workflows, maintain human oversight and measure operational improvements.",

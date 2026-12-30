@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FiArrowRight, FiBookOpen, FiDownload, FiExternalLink } from "react-icons/fi";
 import { caseStudies, getCaseStudy, getCaseStudyImage, getCaseStudyPath, getCaseStudyPdf } from "@/lib/case-studies";
+import { withBrand } from "@/lib/seo";
 import styles from "../CaseStudies.module.css";
 
 const siteUrl = "https://www.indovatetechnologies.com";
@@ -18,7 +19,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const study = getCaseStudy((await params).slug);
   if (!study) notFound();
-  const title = `${study.seoTitle} | Indovate Technologies`;
+  const title = withBrand(study.seoTitle);
   const url = getCaseStudyPath(study.slug);
   const image = getCaseStudyImage(study.slug);
   return {

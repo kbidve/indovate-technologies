@@ -8,11 +8,11 @@ const service: ServicePageData = {
 
   name: "API and CRM Integrations",
 
-  seoTitle: "API and CRM Integrations, Workflow Automation",
+  seoTitle: "CRM Integration and API Automation Services",
 
-  seoDescription: "Stop re-keying data between tools. Indovate Technologies connects your CRM, forms, spreadsheets and business systems through APIs and automated workflows.",
+  seoDescription: "CRM integration that ends manual re-keying: we connect your CRM, forms, spreadsheets and systems through APIs and automated workflows. Discuss your setup.",
 
-  headline: "Connect the tools you already use.",
+  headline: "CRM integration that connects the tools you already use.",
 
   introduction: "When data is copied by hand between forms, spreadsheets, a CRM and accounting software, errors creep in and reports lag. Indovate Technologies connects those systems through their APIs and automates the steps between them, usually without replacing the tools your team already uses. Every integration logs its runs and alerts you when a sync fails.",
 
@@ -91,6 +91,10 @@ const service: ServicePageData = {
     {
       name: "AI Document Assistant",
       href: "/services/ai-document-assistant",
+    },
+    {
+      name: "White-Label Development for Agencies",
+      href: "/services/white-label-development",
     },
     {
       name: "View all services",

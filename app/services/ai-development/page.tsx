@@ -8,7 +8,7 @@ const service: ServicePageData = {
 
   name: "AI & Generative AI Development",
 
-  seoTitle: "AI Development Services & Generative AI",
+  seoTitle: "AI Development Services and Generative AI",
 
   seoDescription:
     "Custom AI development services for businesses worldwide. Build generative AI applications, RAG systems, AI agents and enterprise AI integrations.",
@@ -115,6 +115,10 @@ const service: ServicePageData = {
     {
       name: "ERP & Enterprise Solutions",
       href: "/services/enterprise-solutions",
+    },
+    {
+      name: "Computer Vision Development",
+      href: "/services/computer-vision",
     },
     {
       name: "View all services",

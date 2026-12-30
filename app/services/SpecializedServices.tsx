@@ -21,6 +21,10 @@ const groups = [
       {
         "name": "AI Document Assistant",
         "href": "/services/ai-document-assistant"
+      },
+      {
+        "name": "Computer Vision: Image Classification",
+        "href": "/services/computer-vision"
       }
     ]
   },
@@ -65,6 +69,16 @@ const groups = [
       {
         "name": "API and CRM Integrations",
         "href": "/services/api-crm-integrations"
+      }
+    ]
+  },
+  {
+    "title": "Agency Partnerships",
+    "description": "Software and AI development delivered under your agency's brand.",
+    "links": [
+      {
+        "name": "White-Label Development for Agencies",
+        "href": "/services/white-label-development"
       }
     ]
   }

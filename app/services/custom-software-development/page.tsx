@@ -103,6 +103,10 @@ const service: ServicePageData = {
       href: "/services/ai-development",
     },
     {
+      name: "White-Label Development for Agencies",
+      href: "/services/white-label-development",
+    },
+    {
       name: "View all services",
       href: "/services",
     },

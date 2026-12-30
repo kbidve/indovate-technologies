@@ -6,8 +6,8 @@ import ServicePage, {
 const service: ServicePageData = {
   "slug": "backend-development",
   "name": "Backend Development Services",
-  "seoTitle": "Backend Development Services & API Engineering",
-  "seoDescription": "Custom backend development services using Python, Django and FastAPI. Build REST APIs, database systems, integrations and maintainable backend architecture.",
+  "seoTitle": "Backend Development Services and API Engineering",
+  "seoDescription": "Backend development with Python, Django and FastAPI: REST APIs, databases and integrations built to stay maintainable. Discuss your backend project.",
   "headline": "Backend development services for reliable business applications.",
   "introduction": "Indovate Technologies provides backend development services for businesses building new applications or improving existing software. Our engineering capabilities cover Python backend development, REST APIs, database architecture, background processing, application integrations and performance optimization. We design backend systems around your business requirements, security needs and expected workloads.",
   "offerings": [

@@ -7,7 +7,7 @@ const service: ServicePageData = {
   "slug": "workflow-automation",
   "name": "AI Workflow Automation Services",
   "seoTitle": "AI Workflow Automation Services",
-  "seoDescription": "Build AI-powered workflows for document processing, business approvals, application integrations and repetitive operational tasks. Discuss your project.",
+  "seoDescription": "Workflow automation with AI for document processing, approvals, integrations and repetitive tasks, so staff spend less time on manual steps. Let's talk.",
   "headline": "AI workflow automation services for business operations.",
   "introduction": "Indovate Technologies develops custom workflow automation solutions that connect business applications, enterprise data and operational processes. We combine rule-based automation, AI capabilities and application integrations to help organizations reduce repetitive manual work while maintaining appropriate validation, visibility and human oversight.",
   "offerings": [

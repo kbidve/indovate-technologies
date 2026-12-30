@@ -13,7 +13,7 @@ export const initialInsights: readonly PublishedInsight[] = [
       "A practical guide to comparing custom-built applications and ready-made software based on business requirements, costs, integrations and long-term ownership.",
 
     seoTitle:
-      "Custom Software vs. Off-the-Shelf Software",
+      "Custom Software vs Off-the-Shelf: Which Fits?",
 
     seoDescription:
       "Compare custom software vs. off-the-shelf software based on business requirements, development costs, integrations, scalability and maintenance.",

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import { withBrand } from "@/lib/seo";
+
 import HomeHero from "@/components/home/HomeHero";
 import WhatWeBuild from "@/components/home/WhatWeBuild";
 import TrustedClients from "@/components/home/TrustedClients";
@@ -9,14 +11,15 @@ import FeaturedWork from "@/components/home/FeaturedWork";
 import DeliveryProcess from "@/components/home/DeliveryProcess";
 import FinalCTA from "@/components/home/FinalCTA";
 
-const title =
-  "Custom Software & AI Development Company";
+const title = withBrand(
+  "Custom Software and AI Development Company"
+);
 
 const description =
-  "Indovate Technologies builds custom software, SaaS platforms and AI solutions for businesses worldwide. Discuss your project with our engineering team.";
+  "Custom software and AI development for growing businesses: web apps, SaaS platforms, AI agents and automation that fit how you work. Discuss your project.";
 
 export const metadata: Metadata = {
-  title: { absolute: `${title} | Indovate Technologies` },
+  title: { absolute: title },
 
   description,
 
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: `${title} | Indovate Technologies`,
+    title,
     description,
     url: "/",
     siteName: "Indovate Technologies",
@@ -43,7 +46,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: `${title} | Indovate Technologies`,
+    title,
     description,
     images: [
       "/Images/og-indovate.png",

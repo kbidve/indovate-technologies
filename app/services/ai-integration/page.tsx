@@ -7,7 +7,7 @@ const service: ServicePageData = {
   "slug": "ai-integration",
   "name": "Enterprise AI Integration Services",
   "seoTitle": "Enterprise AI Integration Services",
-  "seoDescription": "Integrate generative AI, LLMs, RAG systems and intelligent assistants into existing enterprise software and SaaS applications. Discuss your AI project.",
+  "seoDescription": "AI integration for existing software: add generative AI, LLMs, RAG and assistants to your enterprise and SaaS applications. Discuss your AI project.",
   "headline": "Enterprise AI integration services for existing applications.",
   "introduction": "Indovate Technologies provides AI integration services for businesses looking to enhance existing software with artificial intelligence. We connect large language models, enterprise knowledge sources, intelligent assistants and AI-powered workflows with your applications through maintainable APIs, suitable architecture and appropriate security controls.",
   "offerings": [
@@ -90,6 +90,10 @@ const service: ServicePageData = {
     {
       "name": "AI & Business Process Automation",
       "href": "/services/business-automation"
+    },
+    {
+      "name": "Computer Vision Development",
+      "href": "/services/computer-vision"
     }
   ],
   "ctaTitle": "Looking to integrate AI into your existing software?",

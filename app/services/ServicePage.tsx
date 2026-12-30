@@ -2,6 +2,8 @@ import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
 import type { Metadata } from "next";
 
+import { withBrand } from "@/lib/seo";
+
 import RelatedInsights from "./RelatedInsights";
 import RelatedCaseStudies from "./RelatedCaseStudies";
 import ServiceBuyerGuide from "./ServiceBuyerGuide";
@@ -25,6 +27,21 @@ export type ServicePageData = {
     title: string;
     description: string;
   }[];
+  /**
+   * Optional sections shown after the use cases. They alternate
+   * background starting with the shaded one, so give an even number
+   * to keep the technologies section on the shaded background.
+   */
+  additionalSections?: {
+    id: string;
+    label: string;
+    heading: string;
+    introduction?: string;
+    items?: {
+      title: string;
+      description: string;
+    }[];
+  }[];
   technologies: string[];
   relatedServices: {
     name: string;
@@ -37,8 +54,7 @@ export type ServicePageData = {
 export function createServiceMetadata(
   service: ServicePageData
 ): Metadata {
-  const title =
-    `${service.seoTitle} | Indovate Technologies`;
+  const title = withBrand(service.seoTitle);
 
   const url = `/services/${service.slug}`;
 
@@ -236,6 +252,51 @@ export default function ServicePage({
 
         </div>
       </section>
+
+      {service.additionalSections?.map((section, index) => (
+        <section
+          key={section.id}
+          className={
+            index % 2 === 0 ? styles.surface : styles.section
+          }
+          aria-labelledby={`${section.id}-heading`}
+        >
+          <div className="iv-container">
+
+            <p className="iv-section-label">
+              {section.label}
+            </p>
+
+            <h2
+              id={`${section.id}-heading`}
+              className="iv-section-heading"
+            >
+              {section.heading}
+            </h2>
+
+            {section.introduction && (
+              <p className={styles.bodyText}>
+                {section.introduction}
+              </p>
+            )}
+
+            {section.items && section.items.length > 0 && (
+              <div className={styles.directory}>
+                {section.items.map((item) => (
+                  <article
+                    key={item.title}
+                    className={styles.offering}
+                  >
+                    <h3>{item.title}</h3>
+                    <p>{item.description}</p>
+                  </article>
+                ))}
+              </div>
+            )}
+
+          </div>
+        </section>
+      ))}
 
       <section
         className={styles.surface}

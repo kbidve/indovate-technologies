@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withBrand } from "@/lib/seo";
 import AboutHero from "./AboutHero";
 import CompanyOverview from "./CompanyOverview";
 import EngineeringPrinciples from "./EngineeringPrinciples";
@@ -7,13 +8,12 @@ import GlobalCollaboration from "./GlobalCollaboration";
 import AboutCTA from "./AboutCTA";
 import AboutStructuredData from "./AboutStructuredData";
 
+const title = withBrand("About Us: Software and AI Engineering Partner");
+
 const description = "Indovate Technologies is an India-based software and AI engineering company providing custom software and enterprise technology services worldwide.";
 
 export const metadata: Metadata = {
-  title: {
-    absolute:
-      "About Indovate Technologies | Software & AI Engineering Company",
-  },
+  title: { absolute: title },
 
   description,
 
@@ -22,8 +22,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title:
-      "About Indovate Technologies | Software & AI Engineering Company",
+    title,
 
     description,
 
@@ -45,8 +44,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "About Indovate Technologies | Software & AI Engineering Company",
+    title,
 
     description,
 

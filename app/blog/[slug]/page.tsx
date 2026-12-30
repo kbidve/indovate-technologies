@@ -13,6 +13,7 @@ import {
   insightCategories,
   type ServiceSlug,
 } from "@/lib/insights";
+import { withBrand } from "@/lib/seo";
 
 import styles from "./Article.module.css";
 import ArticleStructuredData from "./ArticleStructuredData";
@@ -64,8 +65,7 @@ export async function generateMetadata({
     notFound();
   }
 
-  const title =
-    `${article.seoTitle} | Indovate Technologies`;
+  const title = withBrand(article.seoTitle);
 
   return {
     title: {
