@@ -285,8 +285,8 @@ export default function CookiePolicyPage() {
 
               <p>
                 Email:{" "}
-                <a href="mailto:kailas.bidve@indovatetechnologies.com">
-                  kailas.bidve@indovatetechnologies.com
+                <a href="mailto:ganesh.m@indovatetechnologies.com">
+                  ganesh.m@indovatetechnologies.com
                 </a>
               </p>
 

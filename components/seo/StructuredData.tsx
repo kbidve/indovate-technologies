@@ -9,11 +9,11 @@ const organizationSchema = {
   logo: `${siteUrl}/Images/indovate-brand-logo.png`,
   description:
     "Indovate Technologies is a software engineering and AI engineering company building SaaS products, ERP systems, web applications, RAG systems, LLM applications, AI copilots, agentic workflows, and enterprise integrations.",
-  email: "kailas.bidve@indovatetechnologies.com",
+  email: "ganesh.m@indovatetechnologies.com",
 
   contactPoint: {
     "@type": "ContactPoint",
-    email: "kailas.bidve@indovatetechnologies.com",
+    email: "ganesh.m@indovatetechnologies.com",
     contactType: "business inquiries",
     availableLanguage: "English",
   },

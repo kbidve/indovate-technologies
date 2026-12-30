@@ -310,7 +310,7 @@ export async function POST(req: NextRequest) {
 
     const toEmail =
       process.env.CONTACT_TO_EMAIL ||
-      "kailas.bidve@indovatetechnologies.com";
+      "ganesh.m@indovatetechnologies.com";
 
     const fromName =
       process.env.CONTACT_FROM_NAME ||

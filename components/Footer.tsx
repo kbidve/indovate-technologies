@@ -172,10 +172,10 @@ export default function Footer() {
             <address className={styles.address}>
 
               <a
-                href="mailto:kailas.bidve@indovatetechnologies.com"
+                href="mailto:ganesh.m@indovatetechnologies.com"
                 className={styles.email}
               >
-                kailas.bidve@indovatetechnologies.com
+                ganesh.m@indovatetechnologies.com
               </a>
 
               <p>

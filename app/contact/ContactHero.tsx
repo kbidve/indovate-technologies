@@ -57,7 +57,7 @@ export default function ContactHero() {
           </Link>
 
           <a
-            href="mailto:kailas.bidve@indovatetechnologies.com"
+            href="mailto:ganesh.m@indovatetechnologies.com"
             className={styles.emailLink}
           >
             <FiMail
